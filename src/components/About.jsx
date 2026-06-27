@@ -30,7 +30,7 @@ export default function About() {
               <div className="absolute inset-0 grid-backdrop opacity-30" />
               <div className="absolute inset-0 flex flex-col items-center justify-center gap-4 p-8 text-center">
                 <div className="flex h-28 w-28 items-center justify-center rounded-full border border-white/10 bg-white/5 font-display text-4xl font-bold text-gradient">
-                  DV
+                  <img src="/profile.png" alt="Divya Vishalini" className="h-28 w-28 rounded-full object-cover border border-white/10" />
                 </div>
                 <div>
                   <p className="font-display text-lg font-semibold text-white">
