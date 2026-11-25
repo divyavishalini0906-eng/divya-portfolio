@@ -37,7 +37,7 @@ export default function About() {
                     {profile.name}
                   </p>
                   <p className="mt-1 font-mono text-xs uppercase tracking-wider text-cyan-300">
-                    Full Stack Developer
+                    Data Analyst
                   </p>
                 </div>
               </div>
